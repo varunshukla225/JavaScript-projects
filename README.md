@@ -1,3 +1,3 @@
 # JavaScript-projects
 <br>
-author - Varun Shukla 0000kjkj
+author - Varun Shukla 00
